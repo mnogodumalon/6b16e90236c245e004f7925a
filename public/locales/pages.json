@@ -1,0 +1,26 @@
+{
+  "pages": {
+    "en": {
+      "Auswertung": "Results",
+      "Beamer-Ansicht öffnen": "Open Projector View",
+      "Bearbeiten": "Edit",
+      "Bewertungen": "Ratings",
+      "Ersten Vortrag anlegen": "Create First Talk",
+      "Gerade läuft: {0}.": "Now running: {0}.",
+      "Heute im Programm: {0}.": "On today's schedule: {0}.",
+      "Kommentare & Fragen": "Comments & Questions",
+      "Lege den ersten Vortrag an, dann bekommt er einen Link und QR-Code.": "Create the first talk, then it gets a link and QR code.",
+      "Länge": "Length",
+      "Mit Fragen für die Leinwand": "With Questions for the Screen",
+      "Noch keine Kommentare.": "No comments yet.",
+      "Noch keine Vorträge — starte mit dem ersten.": "No talks yet — start with the first one.",
+      "Ohne Bewertung": "Without Rating",
+      "Vortrag anlegen": "Create Talk",
+      "für die Leinwand": "for the screen",
+      "keine Bewertung": "no rating",
+      "noch offen": "still open",
+      "Ø Sterne": "Avg. Stars"
+    }
+  },
+  "v": 1
+}
